@@ -1,1 +1,9 @@
-{"ok":false,"checked_at":null,"changed_at":null,"error":"Workflow has not run yet","source":""}
+{
+ "ok": true,
+ "checked_at": "2026-12-19T16:36:44Z",
+ "changed_at": "2026-12-19T16:36:44Z",
+ "error": null,
+ "note": null,
+ "bytes": 15820205,
+ "source": "https://www.bangabasievening.edu.in/index.php/home/notice"
+}
