@@ -1,9 +1,7 @@
 {
- "ok": true,
- "checked_at": "2026-12-20T15:00:38Z",
+ "ok": false,
+ "checked_at": "2026-12-20T19:26:46Z",
  "changed_at": "2026-12-20T08:32:53Z",
- "error": null,
- "note": null,
- "bytes": 15840145,
+ "error": "URLError: <urlopen error timed out>",
  "source": "https://www.bangabasievening.edu.in/index.php/home/notice"
 }
