@@ -1,9 +1,7 @@
 {
- "ok": true,
- "checked_at": "2026-12-21T08:19:10Z",
+ "ok": false,
+ "checked_at": "2026-12-21T18:04:57Z",
  "changed_at": "2026-12-21T01:47:04Z",
- "error": null,
- "note": null,
- "bytes": 15840147,
+ "error": "got a page (7078 bytes) but it has no notices in it (blocked / error page?)",
  "source": "https://www.bangabasievening.edu.in/index.php/home/notice"
 }
